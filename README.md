@@ -1,5 +1,7 @@
 # Roman Offices, Ranks and Priesthoods
 
+**Live page:** [Roman Offices, Ranks and Priesthoods on Winchester Rogue Traders](https://www.winchesterrtt.com/roman-offices). More Roman research tools: [Roman Military Units and Postings](https://www.winchesterrtt.com/roman-military-units), [Roman Gods and Cults](https://www.winchesterrtt.com/roman-gods) and the [Winchester Rogue Traders home page](https://www.winchesterrtt.com/).
+
 A searchable list of 259 civil and military offices, ranks and priesthoods of the Roman world, from the kings to the Byzantine Empire, by Mark Vickery. It is a companion to *People of the Roman World*, the Roman Military Units list and the Roman Gods list.
 
 ## What you can search
@@ -29,7 +31,7 @@ There is no server and no database. `index.html` and `app.js` read `data/offices
 
 ## Putting it on GitHub Pages
 
-1. Create a public repository (suggested name `Roman_Offices_and_Ranks`).
+1. Use the public repository `Roman_Ranks_and_Offices` (https://github.com/winchesterrtt-sudo/Roman_Ranks_and_Offices).
 2. Upload everything inside `WebFiles` (index.html, app.js, data, LICENSE, README.md, .nojekyll) to the root.
 3. Settings, then Pages: deploy from the `main` branch, `/ (root)` folder.
 4. Embed it in Squarespace with the code in `SEO_Info.txt`.

@@ -1,6 +1,12 @@
 ROMAN OFFICES, RANKS AND PRIESTHOODS
 ====================================
 
+Live page: https://www.winchesterrtt.com/roman-offices
+More Roman research tools:
+  Roman Military Units and Postings: https://www.winchesterrtt.com/roman-military-units
+  Roman Gods and Cults: https://www.winchesterrtt.com/roman-gods
+Winchester Rogue Traders: https://www.winchesterrtt.com/
+
 A searchable list of 259 civil and military offices, ranks and priesthoods of the
 Roman world, from the kings to the Byzantine Empire. It is a companion to
 "People of the Roman World", the Roman Military Units list and the Roman Gods list.
