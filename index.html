@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roman Offices, Ranks and Priesthoods - searchable list</title>
+<meta name="description" content="Search 259 Roman civil and military offices, ranks and priesthoods, from the kings to the Byzantine Empire: who was eligible, dates, the cursus honorum, the gods they served, the people who held them and the army units where each rank is attested.">
+<style>
+:root{--ink:#222;--muted:#666;--line:#e2ded6;--bg:#fff;--head:#f5f2ec;--accent:#7a2e1f}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.4}
+h1{font-size:1.5em;margin:0 0 4px;color:var(--accent)}
+.intro{color:var(--muted);margin:0 0 14px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:10px}
+form .wide{grid-column:1/-1}
+label{font-size:.8em;color:var(--muted);display:block}
+input,select,button{width:100%;padding:8px 9px;font:inherit;border:1px solid #bbb;border-radius:4px;background:#fff}
+button{cursor:pointer;background:var(--accent);color:#fff;border-color:var(--accent)}
+button.alt{background:#fff;color:var(--accent)}
+button:disabled{opacity:.5;cursor:wait}
+.btns{display:flex;gap:8px;align-items:end}
+#state{color:var(--muted);margin:6px 0 10px;min-height:1.4em}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:7px 8px;border-bottom:1px solid var(--line)}
+th{background:var(--head);font-size:.85em;white-space:nowrap}
+tr.hit{cursor:pointer}
+tr.hit:hover,tr.hit.open{background:#faf7f1}
+.sub{color:var(--muted);font-size:.82em}
+.yr{white-space:nowrap}
+.src{font-size:.85em;max-width:260px}
+tr.det td{background:#fcfbf8}
+tr.det p{margin:4px 0}
+tr.det ul{margin:4px 0 4px 18px;padding:0}
+.lnk a{color:var(--accent)}
+.row2{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+#more{width:auto;padding:8px 18px;margin:0}
+footer{margin-top:24px;font-size:.8em;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+@media (max-width:640px){.src,th.src{display:none}}
+.tag{display:inline-block;background:var(--head);border:1px solid var(--line);border-radius:10px;padding:0 8px;margin:1px 3px 1px 0;font-size:.8em}
+.how{background:var(--head);border:1px solid var(--line);border-radius:4px;padding:8px 14px;margin:0 0 14px;font-size:.92em}
+.how ol{margin:6px 0 0 18px;padding:0}
+.scroll{max-height:320px;overflow:auto;border:1px solid var(--line);padding:4px 10px;background:#fff}
+tr.det button{width:auto;padding:5px 12px;margin:4px 0}
+</style>
+</head>
+<body>
+<h1>Roman Offices, Ranks and Priesthoods</h1>
+<p class="intro">259 civil and military offices, ranks and priesthoods of the Roman world, from the kings to the Byzantine Empire: consuls and censors, legionary ranks, Vestals and flamines, provincial and city officials, and late Roman and Byzantine titles. Search by office, abbreviation, the person who held it or a unit it served in, or filter by authority, cursus honorum and date. Click a row for who was eligible, the evidence, the known office holders and the units.</p>
+<div class="how"><b>How to use this page</b><ol>
+<li>Type an office or rank in the first box. Any spelling or abbreviation works: &quot;cos&quot;, &quot;tr pl&quot;, &quot;praetor&quot; or &quot;vestal&quot;.</li>
+<li>Use &quot;Holder&quot; to find an office by a person who held it (for example &quot;agricola&quot; or &quot;cicero&quot;), and &quot;Unit&quot; to find ranks attested in a unit (for example &quot;legio xx&quot; or &quot;tungrorum&quot;).</li>
+<li>Use &quot;Words in the description&quot; for what the office did, who was eligible or the god it served (for example &quot;census&quot;, &quot;equestrian&quot; or &quot;vesta&quot;).</li>
+<li>Narrow the list with Authority (civil, military or priesthood) and Cursus honorum (yes or no), or type a year in &quot;In use in&quot; (for example 50 BC or AD 200) to see only offices that existed then.</li>
+<li>Press Search. Pressing Search with every box empty lists all 259 offices.</li>
+<li>Click a row to open the full entry: notes, sources, the people who held the office, and the units where the rank is attested. Click the row again to close it.</li>
+<li>Use Sort by to order the results by name, start year or number of holders, and Clear to start again. The page address changes as you search, so you can copy it to share the same search.</li>
+</ol></div>
+<form id="form">
+  <div class="wide"><label for="q">Office or rank (any spelling or inscription abbreviation, e.g. "cos", "tr pl", "praefectus castrorum")</label><input id="q" type="search" autocomplete="off"></div>
+  <div><label for="holder">Holder (person's name)</label><input id="holder" placeholder="e.g. agricola, cicero"></div>
+  <div><label for="unit">Unit where attested</label><input id="unit" placeholder="e.g. legio xx, tungrorum"></div>
+  <div><label for="text">Words in the description</label><input id="text" placeholder="e.g. census, equestrian, vesta"></div>
+  <div><label for="auth">Authority</label><select id="auth"><option value="">Any</option></select></div>
+  <div><label for="cursus">Cursus honorum</label><select id="cursus"><option value="">Any</option><option value="Yes">Yes (senatorial career step)</option><option value="No">No</option></select></div>
+  <div><label for="year">In use in (year)</label><input id="year" placeholder="e.g. 50 BC or AD 200"></div>
+  <div><label for="sort">Sort by</label><select id="sort"><option value="name">Name</option><option value="sy">Start year</option><option value="nh">Number of holders</option><option value="file">List order</option></select></div>
+  <div class="btns"><button id="go" type="submit" disabled>Search</button><button id="clear" class="alt" type="button">Clear</button></div>
+</form>
+<div id="state">Loading...</div>
+<div class="wrap"><table><thead><tr><th>Office or rank</th><th>Authority</th><th>Who</th><th>Years</th><th class="src">Holders</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="row2"><button id="more" class="alt" type="button" hidden>Show more</button></div>
+<footer>
+Compiled by computer and by hand from ancient writers and modern reference works. Early dates are traditional (the kings, Numa's priesthoods). Office holders are taken from the list <i>People of the Roman World</i>; some of its dates are broad estimates, shown with "c.", and ranks that name no office exactly (for example a bare "aedile") are matched to an office only where the notes allow it, so the holder lists are incomplete. Units come from the inscription data behind the Roman Military Units list.<br>
+Sources: ancient authors and standard works named in each entry; dates checked on Wikipedia pages where a web page is named (CC BY-SA 4.0). Inscription data: EDH (CC BY-SA 4.0), LIST v1.2 (CC BY 4.0) and <a href="https://romaninscriptionsofbritain.org/" target="_blank" rel="noopener">Roman Inscriptions of Britain</a> (CC BY 4.0). The data has been selected, merged and annotated from these sources and changed from the originals.<br>
+&copy; 2026 Mark Vickery. This list is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. See the LICENSE file for full details.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

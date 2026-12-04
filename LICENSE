@@ -1,0 +1,31 @@
+Roman Offices, Ranks and Priesthoods - searchable list
+Copyright (c) 2026 Mark Vickery
+
+This dataset (the list of offices, the data/ folder and the accompanying
+text files) is licensed under the Creative Commons Attribution-ShareAlike 4.0
+International licence (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/
+
+You may share and adapt it, including commercially, provided you give
+appropriate credit, indicate if changes were made, and distribute your
+contributions under the same licence.
+
+CHANGES MADE
+The entries were written, selected, merged and annotated by Mark Vickery from
+the sources below. The office holders and units were matched by script from
+the lists People of the Roman World and Roman Military Units and changed from
+the originals.
+
+SOURCES AND THEIR LICENCES
+- Ancient authors and standard works, as named in the Source column of each
+  entry. They are used for facts only; no text is reproduced.
+- Wikipedia articles named after "web check:" in the Source column (dates
+  checked there), CC BY-SA 4.0, https://en.wikipedia.org/ .
+- Office holders: the list People of the Roman World (Mark Vickery), built from
+  the Epigraphic Database Heidelberg (EDH, CC BY-SA 4.0), Latin Inscriptions in
+  Space and Time (LIST) v1.2 (CC BY 4.0; Kase, Hermankova and Sobotkova, Zenodo
+  10473706), Roman Inscriptions of Britain (RIB Online, CC BY 4.0,
+  https://romaninscriptionsofbritain.org/ ) and ancient texts. See that
+  list's own LICENSE for the full credits.
+- Units: the inscription data behind the Roman Military Units list (LIST, RIB,
+  EDH as above).

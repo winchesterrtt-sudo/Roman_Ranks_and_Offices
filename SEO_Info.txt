@@ -1,0 +1,12 @@
+SEO_Info.txt - Roman Offices, Ranks and Priesthoods (index.html)
+Last_Updated: 04/12/2026 18:20
+
+Page title: Roman Offices, Ranks and Priesthoods - searchable list of Roman magistracies, army ranks and priests
+Meta description: Search 259 Roman civil and military offices, ranks and priesthoods, from the kings to the Byzantine Empire: who was eligible, dates, the cursus honorum, the gods they served, the people who held them and the army units where each rank is attested.
+Heading (h1): Roman Offices, Ranks and Priesthoods
+Squarespace page address: to be confirmed by Mark (suggested: https://www.winchesterrtt.com/roman-offices)
+GitHub repository and Pages address: to be confirmed by Mark (suggested repository name Roman_Offices_and_Ranks; address https://winchesterrtt-sudo.github.io/Roman_Offices_and_Ranks/)
+Keywords: Roman offices, cursus honorum, Roman magistrates, Roman army ranks, centurion, legatus, consul, praetor, Roman priesthoods, Vestal Virgins, flamen, Roman titles, Byzantine ranks
+
+Embed code for Squarespace (Code block; use once the GitHub address above is confirmed):
+<iframe src="https://winchesterrtt-sudo.github.io/Roman_Offices_and_Ranks/" title="Roman Offices, Ranks and Priesthoods" width="100%" height="900" style="border:0;display:block" loading="lazy"></iframe>
