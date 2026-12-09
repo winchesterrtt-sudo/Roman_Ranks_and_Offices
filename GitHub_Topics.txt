@@ -1,0 +1,26 @@
+GitHub_Topics.txt - Roman Offices, Ranks and Priesthoods
+Last_Updated: 04/12/2026 23:20
+
+Paste the line below into the Topics box on the repository's About cog (not the SEO keywords: those are for Squarespace).
+GitHub allows at most 20 topics per repository. Each must be lowercase, with hyphens instead of spaces, and no longer than 50 characters.
+
+cursus-honorum roman-offices roman-magistrates roman-army-ranks roman-priesthoods roman-history ancient-rome roman-republic roman-empire latin-inscriptions epigraphy byzantine-empire searchable-database open-data cc-by-sa digital-humanities javascript
+
+One per line (if the box takes only one at a time):
+cursus-honorum
+roman-offices
+roman-magistrates
+roman-army-ranks
+roman-priesthoods
+roman-history
+ancient-rome
+roman-republic
+roman-empire
+latin-inscriptions
+epigraphy
+byzantine-empire
+searchable-database
+open-data
+cc-by-sa
+digital-humanities
+javascript

@@ -3,6 +3,8 @@ ROMAN OFFICES, RANKS AND PRIESTHOODS
 
 Live page: https://www.winchesterrtt.com/roman-offices
 More Roman research tools:
+  People of the Roman World: https://www.winchesterrtt.com/roman-names
+  Roman History Timeline: https://www.winchesterrtt.com/roman-history-timeline
   Roman Military Units and Postings: https://www.winchesterrtt.com/roman-military-units
   Roman Gods and Cults: https://www.winchesterrtt.com/roman-gods
 Winchester Rogue Traders: https://www.winchesterrtt.com/
