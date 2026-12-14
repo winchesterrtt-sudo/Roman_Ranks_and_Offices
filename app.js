@@ -71,7 +71,7 @@
     return `<tr class="hit" tabindex="0"><td><b>${esc(g('name'))}</b></td><td>${esc(g('auth'))}</td>
 <td>${esc(g('status'))}${g('deity') ? `<div class="sub">God: ${esc(g('deity'))}</div>` : ''}</td>
 <td class="yr">${esc(spanOut(r))}<div class="sub">${g('cursus') === 'Yes' ? 'Cursus honorum' : ''}</div></td><td class="src">${n ? n.toLocaleString() : '-'}</td></tr>
-<tr class="det" hidden><td colspan="5">${para('What it was', g('notes'))}${para('Deity', g('deity'))}${para('Also written', g('ns'))}${hold}${units}${g('src') ? `<p class="sub">Sources: ${esc(g('src'))}</p>` : ''}${g('upd') ? `<p class="sub">Last updated: ${esc(g('upd'))}</p>` : ''}</td></tr>`;
+<tr class="det" hidden><td colspan="5">${para('What the title means', g('meaning'))}${para('What it was', g('notes'))}${para('Deity', g('deity'))}${para('Also written', g('ns'))}${hold}${units}${g('src') ? `<p class="sub">Sources: ${esc(g('src'))}</p>` : ''}${g('msrc') ? `<p class="sub">Meaning of the title: ${esc(g('msrc'))}</p>` : ''}${g('upd') ? `<p class="sub">Last updated: ${esc(g('upd'))}</p>` : ''}</td></tr>`;
   }
 
   document.addEventListener('click', e => {
