@@ -15,7 +15,7 @@ A searchable list of 639 civil and military offices, ranks and priesthoods of th
 
 ## How the site works
 
-There is no server and no database. `index.html` and `app.js` read `data/offices.json` (about 1.1 MB) and search it in the browser. Seven offices (Consul, Senator, Praetor, Decurio, Proconsul, Centurio, Veteranus) have more holders than fit in one cell, so the page shows only the first part of their lists; the complete lists are in `Office_Holders_Full.txt` in the project folder. It is built from `Roman_Offices_and_Ranks.txt` by `scripts/build_site_data.py` in the `Roman_Offices` project folder.
+There is no server and no database. `index.html` and `app.js` read `data/offices.json` (about 1.2 MB) and search it in the browser. Five offices (Centurio, Consul, Decurio, Senator, Veteranus) have more holders than fit in one cell, so the page shows only the first part of their lists; the complete lists are in `Office_Holders_Full.txt` in the project folder. It is built from `Roman_Offices_and_Ranks.txt` by `scripts/build_site_data.py` in the `Roman_Offices` project folder.
 
 ## Files
 

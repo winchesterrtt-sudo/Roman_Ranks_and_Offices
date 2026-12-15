@@ -18,9 +18,9 @@ HOW TO SEARCH
 - Holder: people known to have held the office. Unit: units where a rank is attested.
 - Words in the description: what it did, who was eligible, the god it served.
 - Filters: period, culture, authority, subtype, cursus honorum, a year the office was in use.
-- Pay: shown in the full entry for 55 offices, with each figure marked attested,
-  worked out or modern estimate.
-- Click a row for the full entry. Seven offices with very long holder lists show only
+- Pay: shown in the full entry for 263 offices, with each figure marked attested,
+  worked out, modern estimate, legal maximum or doubtful.
+- Click a row for the full entry. Five offices with very long holder lists show only
   the first part of the list (the full lists are in Office_Holders_Full.txt).
 
 FILES
