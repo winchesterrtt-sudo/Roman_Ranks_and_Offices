@@ -9,7 +9,7 @@ More Roman research tools:
   Roman Gods and Cults: https://www.winchesterrtt.com/roman-gods
 Winchester Rogue Traders: https://www.winchesterrtt.com/
 
-A searchable list of 361 civil and military offices, ranks and priesthoods of the
+A searchable list of 639 civil and military offices, ranks and priesthoods of the
 Roman world, from the kings to the Byzantine Empire. It is a companion to
 "People of the Roman World", the Roman Military Units list and the Roman Gods list.
 
@@ -17,8 +17,10 @@ HOW TO SEARCH
 - Office or rank: any spelling or inscription abbreviation (COS, TR PL).
 - Holder: people known to have held the office. Unit: units where a rank is attested.
 - Words in the description: what it did, who was eligible, the god it served.
-- Filters: authority, cursus honorum, a year the office was in use.
-- Click a row for the full entry. Six offices with very long holder lists show only
+- Filters: period, culture, authority, subtype, cursus honorum, a year the office was in use.
+- Pay: shown in the full entry for 55 offices, with each figure marked attested,
+  worked out or modern estimate.
+- Click a row for the full entry. Seven offices with very long holder lists show only
   the first part of the list (the full lists are in Office_Holders_Full.txt).
 
 FILES

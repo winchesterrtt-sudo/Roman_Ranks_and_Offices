@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roman Offices, Ranks and Priesthoods - searchable list</title>
-<meta name="description" content="Search 361 Roman civil and military offices, ranks and priesthoods, from the kings to the Byzantine Empire: who was eligible, dates, the cursus honorum, the gods they served, the people who held them and the army units where each rank is attested.">
+<meta name="description" content="Search 639 Roman civil and military offices, ranks and priesthoods, from the kings to the Byzantine Empire: who was eligible, dates, the cursus honorum, the gods they served, the people who held them and the army units where each rank is attested.">
 <style>
 :root{--ink:#222;--muted:#666;--line:#e2ded6;--bg:#fff;--head:#f5f2ec;--accent:#7a2e1f}
 *{box-sizing:border-box}
@@ -13,6 +13,7 @@ h1{font-size:1.5em;margin:0 0 4px;color:var(--accent)}
 .intro{color:var(--muted);margin:0 0 14px}
 form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:10px}
 form .wide{grid-column:1/-1}
+form .main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:8px}
 label{font-size:.8em;color:var(--muted);display:block}
 input,select,button{width:100%;padding:8px 9px;font:inherit;border:1px solid #bbb;border-radius:4px;background:#fff}
 button{cursor:pointer;background:var(--accent);color:#fff;border-color:var(--accent)}
@@ -36,7 +37,8 @@ tr.det ul{margin:4px 0 4px 18px;padding:0}
 .row2{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
 #more{width:auto;padding:8px 18px;margin:0}
 footer{margin-top:24px;font-size:.8em;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
-@media (max-width:640px){.src,th.src{display:none}}
+td.sen,th.sen{text-align:center}
+@media (max-width:640px){.src,th.src,td.au,th.au{display:none}.sen{font-size:.9em}td,th{padding-left:4px;padding-right:4px}td.yr{white-space:normal}table{font-size:.88em}}
 .tag{display:inline-block;background:var(--head);border:1px solid var(--line);border-radius:10px;padding:0 8px;margin:1px 3px 1px 0;font-size:.8em}
 .how{background:var(--head);border:1px solid var(--line);border-radius:4px;padding:8px 14px;margin:0 0 14px;font-size:.92em}
 .how ol{margin:6px 0 0 18px;padding:0}
@@ -46,34 +48,39 @@ tr.det button{width:auto;padding:5px 12px;margin:4px 0}
 </head>
 <body>
 <h1>Roman Offices, Ranks and Priesthoods</h1>
-<p class="intro">361 civil and military offices, ranks and priesthoods of the Roman world, from the kings to the Byzantine Empire: consuls and censors, legionary ranks, Vestals and flamines, provincial and city officials, and late Roman and Byzantine titles. Search by office, abbreviation, the person who held it or a unit it served in, or filter by authority, cursus honorum and date. Click a row for who was eligible, the evidence, the known office holders and the units.</p>
+<p class="intro">639 civil and military offices, ranks and priesthoods of the Roman world, from the kings to the Byzantine Empire: consuls and censors, legionary ranks, Vestals and flamines, provincial and city officials, and late Roman and Byzantine titles, with the four basic legal statuses: citizen, freedman, peregrine and slave. Search by office, abbreviation, the person who held it or a unit it served in, or filter by period, culture, authority, subtype, cursus honorum and date. Click a row for who was eligible, the evidence, the known office holders and the units.</p>
 <div class="how"><b>How to use this page</b><ol>
 <li>Type an office or rank in the first box. Any spelling or abbreviation works: &quot;cos&quot;, &quot;tr pl&quot;, &quot;praetor&quot; or &quot;vestal&quot;.</li>
 <li>Use &quot;Holder&quot; to find an office by a person who held it (for example &quot;agricola&quot; or &quot;cicero&quot;), and &quot;Unit&quot; to find ranks attested in a unit (for example &quot;legio xx&quot; or &quot;tungrorum&quot;).</li>
 <li>Use &quot;Words in the description&quot; for what the office did, who was eligible or the god it served (for example &quot;census&quot;, &quot;equestrian&quot; or &quot;vesta&quot;).</li>
-<li>Narrow the list with Authority (civil, military or priesthood) and Cursus honorum (yes or no), or type a year in &quot;In use in&quot; (for example 50 BC or AD 200) to see only offices that existed then.</li>
-<li>Press Search. Pressing Search with every box empty lists all 465 offices.</li>
-<li>Click a row to open the full entry: what the title means, notes, sources, the people who held the office, and the units where the rank is attested. Click the row again to close it.</li>
-<li>Use Sort by to order the results by name, start year or number of holders, and Clear to start again. The page address changes as you search, so you can copy it to share the same search.</li>
+<li>Narrow the list with the four main filters, working from left to right: Period, Culture (such as Greek or Egyptian), Authority (civil, military or priesthood) and Subtype (the kind of job, such as Law and order). Each choice shortens the lists after it to what is still available. An office can have several periods, cultures and subtypes, and is found under each of them: Consul, for example, is found under four periods. You can also choose Cursus honorum (yes or no) or type a year in &quot;In use in&quot; (for example 50 BC or AD 200) to see only offices that existed then.</li>
+<li>Press Search. Pressing Search with every box empty lists all 639 offices.</li>
+<li>Click a row to open the full entry: what the title means, what the office was, what it paid (where that is known), sources, the people who held the office, and the units where the rank is attested. Click the row again to close it.</li>
+<li>The Seniority column gives each office its place. Results come in that order: within each Authority, 1 is the most senior (the emperor), and offices of about equal standing share a number. Use Sort by to order them by name, start year or number of holders instead, and Clear to start again. The page address changes as you search, so you can copy it to share the same search.</li>
 </ol></div>
 <form id="form">
   <div class="wide"><label for="q">Office or rank (any spelling or inscription abbreviation, e.g. "cos", "tr pl", "praefectus castrorum")</label><input id="q" type="search" autocomplete="off"></div>
+  <div class="wide main">
+    <div><label for="period">Period</label><select id="period"><option value="">Any</option><option value="Kings">Kings (to 510 BC)</option><option value="Republic">Republic (509 to 28 BC)</option><option value="Empire">Empire (27 BC to AD 283)</option><option value="Late Empire">Late Empire (AD 284 to 476)</option><option value="Byzantine">Byzantine (from AD 477)</option></select></div>
+    <div><label for="culture">Culture</label><select id="culture"><option value="">Any</option></select></div>
+    <div><label for="auth">Authority</label><select id="auth"><option value="">Any</option></select></div>
+    <div><label for="subtype">Subtype</label><select id="subtype"><option value="">Any</option></select></div>
+  </div>
   <div><label for="holder">Holder (person's name)</label><input id="holder" placeholder="e.g. agricola, cicero"></div>
   <div><label for="unit">Unit where attested</label><input id="unit" placeholder="e.g. legio xx, tungrorum"></div>
   <div><label for="text">Words in the description</label><input id="text" placeholder="e.g. census, equestrian, vesta"></div>
-  <div><label for="auth">Authority</label><select id="auth"><option value="">Any</option></select></div>
   <div><label for="cursus">Cursus honorum</label><select id="cursus"><option value="">Any</option><option value="Yes">Yes (senatorial career step)</option><option value="No">No</option></select></div>
   <div><label for="year">In use in (year)</label><input id="year" placeholder="e.g. 50 BC or AD 200"></div>
-  <div><label for="sort">Sort by</label><select id="sort"><option value="name">Name</option><option value="sy">Start year</option><option value="nh">Number of holders</option><option value="file">List order</option></select></div>
+  <div><label for="sort">Sort by</label><select id="sort"><option value="sen">Seniority</option><option value="name">Name</option><option value="sy">Start year</option><option value="nh">Number of holders</option><option value="file">List order</option></select></div>
   <div class="btns"><button id="go" type="submit" disabled>Search</button><button id="clear" class="alt" type="button">Clear</button></div>
 </form>
 <div id="state">Loading...</div>
-<div class="wrap"><table><thead><tr><th>Office or rank</th><th>Authority</th><th>Who</th><th>Years</th><th class="src">Holders</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="wrap"><table><thead><tr><th>Office or rank</th><th class="au">Authority</th><th class="sen" title="1 is the most senior within each Authority">Seniority</th><th>Who</th><th>Years</th><th class="src">Holders</th></tr></thead><tbody id="rows"></tbody></table></div>
 <div class="row2"><button id="more" class="alt" type="button" hidden>Show more</button></div>
 <footer>
-Compiled by computer and by hand from ancient writers and modern reference works. Early dates are traditional (the kings, Numa's priesthoods). Office holders are taken from the list <i>People of the Roman World</i>; some of its dates are broad estimates, shown with "c.", and ranks that name no office exactly (for example a bare "aedile") are matched to an office only where the notes allow it, so the holder lists are incomplete. Units come from the inscription data behind the Roman Military Units list.<br>
-Sources: ancient authors and standard works named in each entry; dates checked on Wikipedia pages where a web page is named (CC BY-SA 4.0). Inscription data: EDH (CC BY-SA 4.0), LIST v1.2 (CC BY 4.0), EDR, Epigraphic Database Roma, v12 EpiDoc (CC BY 4.0) and <a href="https://romaninscriptionsofbritain.org/" target="_blank" rel="noopener">Roman Inscriptions of Britain</a> (CC BY 4.0). Late Roman offices: <i>Notitia Dignitatum</i>, ed. Seeck (1876, public domain), web transcription by <a href="https://www.pvv.ntnu.no/~halsteis/notitia.htm" target="_blank" rel="noopener">Halstein Sj&oslash;lie</a>. The data has been selected, merged and annotated from these sources and changed from the originals.<br>
-Title meanings: what each Latin or Greek title means, written from the meaning of the words (12/12/2026); not yet checked against a dictionary.<br>
+Compiled from ancient writers and modern reference works. Early dates are traditional (the kings, Numa's priesthoods). Office holders are taken from the list <i>People of the Roman World</i>; some of its dates are broad estimates, shown with "c.", and ranks that name no office exactly (for example a bare "aedile") are matched to an office only where the notes allow it, so the holder lists are incomplete. Units come from the inscription data behind the Roman Military Units list. Pay is given only where there is evidence, and each figure is marked: attested (an ancient source gives it), worked out (from an attested figure or grade) or modern estimate. Most army figures follow the scale worked out by M. A. Speidel; historians do not agree on all of it.<br>
+Sources: ancient authors and standard works named in each entry; dates checked on Wikipedia pages where a web page is named (CC BY-SA 4.0). Word meanings: checked against Lewis and Short, <i>A Latin Dictionary</i>, and Liddell, Scott and Jones, <i>A Greek-English Lexicon</i>, from the <a href="https://www.perseus.tufts.edu/" target="_blank" rel="noopener">Perseus Digital Library</a> (CC BY-SA). Inscription data: EDH (CC BY-SA 4.0), LIST v1.2 (CC BY 4.0), EDR, Epigraphic Database Roma, v12 EpiDoc (CC BY 4.0) and <a href="https://romaninscriptionsofbritain.org/" target="_blank" rel="noopener">Roman Inscriptions of Britain</a> (CC BY 4.0). Greek, Egyptian, Punic and Jewish offices: I.Sicily (CC BY 4.0), Inscriptions of the Northern Black Sea, IOSPE (CC BY 2.0 UK), Inscriptions of Aphrodisias 2007, <a href="http://insaph.kcl.ac.uk/iaph2007/" target="_blank" rel="noopener">insaph.kcl.ac.uk</a> (CC BY 2.5), the papyri of the Duke Databank, DDbDP/HGV (CC BY 3.0), Inscriptions of Roman Tripolitania 2021 (CC BY-NC-SA 4.0) and Inscriptions of Israel/Palestine (CC BY-NC 4.0); these keep their own licences. Late Roman offices: <i>Notitia Dignitatum</i>, ed. Seeck (1876, public domain), web transcription by <a href="https://www.pvv.ntnu.no/~halsteis/notitia.htm" target="_blank" rel="noopener">Halstein Sj&oslash;lie</a>. The data has been selected, merged and annotated from these sources and changed from the originals.<br>
+Title meanings: what each Latin or Greek title means, from the meaning of the words.<br>
 &copy; 2026 Mark Vickery. This list is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. See the LICENSE file for full details.
 </footer>
 <script src="app.js"></script>

@@ -1,8 +1,8 @@
 SEO_Info.txt - Roman Offices, Ranks and Priesthoods (index.html)
-Last_Updated: 04/12/2026 22:20
+Last_Updated: 15/12/2026 09:49
 
 Page title: Roman Offices, Ranks and Priesthoods - searchable list of Roman magistracies, army ranks and priests
-Meta description: Search 361 Roman civil and military offices, ranks and priesthoods, from the kings to the Byzantine Empire: who was eligible, dates, the cursus honorum, the gods they served, the people who held them and the army units where each rank is attested.
+Meta description: Search 639 Roman civil and military offices, ranks and priesthoods, from the kings to the Byzantine Empire: who was eligible, dates, the cursus honorum, the gods they served, the people who held them and the army units where each rank is attested.
 Heading (h1): Roman Offices, Ranks and Priesthoods
 Squarespace page address: https://www.winchesterrtt.com/roman-offices (confirmed by Mark 04/12/2026)
 Squarespace browser title: Roman Offices, Ranks and Priesthoods - searchable list of Roman magistracies, army ranks and priests — Winchester Rogue Traders

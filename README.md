@@ -2,7 +2,7 @@
 
 **Live page:** [Roman Offices, Ranks and Priesthoods on Winchester Rogue Traders](https://www.winchesterrtt.com/roman-offices). More Roman research tools: [People of the Roman World](https://www.winchesterrtt.com/roman-names), [Roman History Timeline](https://www.winchesterrtt.com/roman-history-timeline), [Roman Military Units and Postings](https://www.winchesterrtt.com/roman-military-units), [Roman Gods and Cults](https://www.winchesterrtt.com/roman-gods) and the [Winchester Rogue Traders home page](https://www.winchesterrtt.com/).
 
-A searchable list of 361 civil and military offices, ranks and priesthoods of the Roman world, from the kings to the Byzantine Empire, by Mark Vickery. It is a companion to *People of the Roman World*, the Roman Military Units list and the Roman Gods list.
+A searchable list of 639 civil and military offices, ranks and priesthoods of the Roman world, from the kings to the Byzantine Empire, by Mark Vickery. It is a companion to *People of the Roman World*, the Roman Military Units list and the Roman Gods list.
 
 ## What you can search
 
@@ -10,12 +10,12 @@ A searchable list of 361 civil and military offices, ranks and priesthoods of th
 - **Holder:** the people known to have held the office.
 - **Unit:** the army units where a rank is attested.
 - **Words in the description:** what the office did, who was eligible, the god it served.
-- **Filters:** authority (civil, military, priesthood), cursus honorum, and a year the office was in use.
-- **Sort:** by name, start year or number of holders. Click a row for the full entry.
+- **Filters:** period, culture, authority (civil, military, priesthood), subtype (each choice shortens the lists after it), cursus honorum, and a year the office was in use.
+- **Sort:** by seniority (1 = the emperor, within each authority), name, start year or number of holders. Click a row for the full entry.
 
 ## How the site works
 
-There is no server and no database. `index.html` and `app.js` read `data/offices.json` (about 0.65 MB) and search it in the browser. Six offices (Consul, Senator, Decurio, Proconsul, Centurio, Veteranus) have more holders than fit in one cell, so the page shows only the first part of their lists; the complete lists are in `Office_Holders_Full.txt` in the project folder. It is built from `Roman_Offices_and_Ranks.txt` by `scripts/build_site_data.py` in the `Roman_Offices` project folder.
+There is no server and no database. `index.html` and `app.js` read `data/offices.json` (about 1.1 MB) and search it in the browser. Seven offices (Consul, Senator, Praetor, Decurio, Proconsul, Centurio, Veteranus) have more holders than fit in one cell, so the page shows only the first part of their lists; the complete lists are in `Office_Holders_Full.txt` in the project folder. It is built from `Roman_Offices_and_Ranks.txt` by `scripts/build_site_data.py` in the `Roman_Offices` project folder.
 
 ## Files
 

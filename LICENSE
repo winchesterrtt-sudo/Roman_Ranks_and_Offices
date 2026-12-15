@@ -32,3 +32,14 @@ SOURCES AND THEIR LICENCES
 - 92 offices added on 11/12/2026 were found in the inscriptions of Rome and Italy:
   EDR, Epigraphic Database Roma, EpiDoc edition v12 (Sapienza University of
   Rome and partners; CC BY 4.0; https://zenodo.org/records/18468635 ).
+- Greek, Egyptian, Punic and Jewish offices (these sources keep their own licences):
+  I.Sicily (CC BY 4.0); Inscriptions of the Northern Black Sea, IOSPE (CC BY
+  2.0 UK); Inscriptions of Aphrodisias 2007 (CC BY 2.5,
+  http://insaph.kcl.ac.uk/iaph2007/ ); the Duke Databank papyri, DDbDP/HGV
+  (CC BY 3.0); Inscriptions of Roman Tripolitania 2021 (CC BY-NC-SA 4.0);
+  Inscriptions of Israel/Palestine (CC BY-NC 4.0).
+
+Word meanings were checked against Lewis and Short, A Latin Dictionary, and
+Liddell, Scott and Jones, A Greek-English Lexicon,
+digital edition of the Perseus Digital Library (https://www.perseus.tufts.edu/),
+CC BY-SA, https://github.com/PerseusDL/lexica
