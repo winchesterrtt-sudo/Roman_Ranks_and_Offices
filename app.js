@@ -9,9 +9,9 @@
     Military: ['Commanders and officers', 'Centurions and junior officers', 'Soldiers and specialists', 'Cavalry and auxiliaries', 'Guard and city troops', 'Fleet and frontier'],
     Priesthood: ['Priests and colleges', 'Imperial cult', 'Mystery cults', 'Diviners and temple staff', 'Christian, Jewish and other faiths']
   };
-  // main filters, left to right: each one offers only what the choices before it leave (Mark 15/12/2026)
+  // main filters, left to right: each one offers only what the choices before it leave (15/12/2026)
   const CHAIN = ['period', 'culture', 'auth', 'subtype'];
-  const CULTURES = ['Roman', 'Greek', 'Egyptian', 'Byzantine', 'Macedonian and Hellenistic', 'Jewish', 'Persian', 'Gallic', 'Italic and Punic'];
+  const CULTURES = ['Roman', 'Greek', 'Egyptian', 'Byzantine', 'Gothic', 'Macedonian and Hellenistic', 'Jewish', 'Persian', 'Gallic', 'Italic and Punic'];
   let C = {}, ROWS = [], HAY = [], found = [], shown = 0;
 
   const fold = s => String(s == null ? '' : s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/j/g, 'i').replace(/v/g, 'u');

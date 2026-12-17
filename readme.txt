@@ -9,7 +9,7 @@ More Roman research tools:
   Roman Gods and Cults: https://www.winchesterrtt.com/roman-gods
 Winchester Rogue Traders: https://www.winchesterrtt.com/
 
-A searchable list of 639 civil and military offices, ranks and priesthoods of the
+A searchable list of 778 civil and military offices, ranks and priesthoods of the
 Roman world, from the kings to the Byzantine Empire. It is a companion to
 "People of the Roman World", the Roman Military Units list and the Roman Gods list.
 
@@ -40,5 +40,7 @@ LIMITS
 Office holders come from People of the Roman World; some of its dates are broad
 estimates, and ranks that do not name an office exactly are matched only where the
 notes allow, so holder lists are incomplete.
+
+Ancient texts: Ammianus Marcellinus, Arrian, Athenaeus, Cassius Dio, Cicero, Dio Chrysostom, Diogenes Laertius, Herodian, Josephus, Julian, Livy, Lucian, Philostratus, Plutarch, Seneca the Younger, Suetonius, Tacitus, Valerius Maximus and Xenophon were read in the digital editions of the Perseus Digital Library (https://www.perseus.tufts.edu/, CC BY-SA 4.0). Athenaeus is the translation by C. D. Yonge (1854). Letters of Cassiodorus: the translation by Thomas Hodgkin (1886), from Project Gutenberg. Coins: Online Coins of the Roman Empire (OCRE) and Coinage of the Roman Republic Online (CRRO), American Numismatic Society (https://numismatics.org/ocre/, ODbL 1.0). Aelius Aristides, Artemidorus, Galen, Libanius, Philo and Polyaenus were read in the First1KGreek editions of the Open Greek and Latin Project (CC BY-SA 4.0). Aurelius Victor, Claudius Mamertinus, Curtius Rufus, the Epitome de Caesaribus, Festus, Macrobius, Quintilian and Seneca the Elder were read in the Latin texts of the Tesserae Project (UB Public License 1.0). Other authors come from The Latin Library and from older translations, out of copyright. Facts were taken from these texts and put in new words.
 
 (c) 2026 Mark Vickery. CC BY-SA 4.0.
