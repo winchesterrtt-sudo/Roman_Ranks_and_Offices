@@ -1,4 +1,4 @@
-/* Roman Offices, Ranks and Priesthoods: search page. Reads data/offices.json (built by scripts/build_site_data.py). */
+/* Roman Offices, Ranks and Priesthoods: search page. Reads data/offices.json. */
 (() => {
   const $ = id => document.getElementById(id);
   const PAGE = 100;
